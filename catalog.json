@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "apps": [
+    {
+      "id": "onde",
+      "name": "Onde",
+      "author": "RaptorZenith",
+      "category": "Multimédia",
+      "fr": "Lecteur audio et vidéo portable avec bibliothèque, playlists, égaliseur et mini-lecteur.",
+      "en": "Portable audio and video player with library, playlists, equalizer and mini player.",
+      "type": "portable",
+      "platform": "win-x64",
+      "version": "0.5.0",
+      "channel": "Stable",
+      "page": "https://www.raptordev.eu/onde/",
+      "url": "https://www.raptordev.eu/onde/Onde-0.5.0-Windows-x64.exe",
+      "bytes": 155286646,
+      "sha256": "8855025D55EF55C1D71D79B9EC3B26A81EED3BDBDF4DCEEC6D54B8D7BD5CBCF8"
+    }
+  ]
+}
