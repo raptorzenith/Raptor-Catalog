@@ -1,6 +1,6 @@
 # Raptor Catalog
 
-[Actualiser les fiches du Hub](docs/DISCOVERY.md) · [Schéma des paquets](schemas/catalog.json)
+[Actualiser les fiches du Hub](docs/DISCOVERY.md) · [Schéma des paquets](schemas/catalog.schema.json) · [Manifestes 1.0](schemas/raptor.schema.json)
 
 Schemas and metadata for RAPTOR applications.
 

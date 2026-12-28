@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "id": "example-desktop",
+  "name": "Example desktop",
+  "version": null,
+  "author": "Example",
+  "publisher": "RAPTOR",
+  "type": "desktop",
+  "category": "other",
+  "status": "development",
+  "channel": "alpha",
+  "description": {
+    "fr": "Exemple non distribuable",
+    "en": "Non-distributable example"
+  },
+  "repository": null,
+  "license": null,
+  "platforms": [],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "assets": {
+    "screenshots": []
+  },
+  "distribution": {
+    "provider": "source",
+    "packages": []
+  },
+  "capabilities": {
+    "installable": false
+  },
+  "dependencies": [],
+  "links": {}
+}

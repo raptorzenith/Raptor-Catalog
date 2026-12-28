@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "id": "example-portable",
+  "name": "Example portable",
+  "version": null,
+  "author": "Example",
+  "publisher": "RAPTOR",
+  "type": "portable",
+  "category": "other",
+  "status": "development",
+  "channel": "alpha",
+  "description": {
+    "fr": "Exemple non distribuable",
+    "en": "Non-distributable example"
+  },
+  "repository": null,
+  "license": null,
+  "platforms": [],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "assets": {
+    "screenshots": []
+  },
+  "distribution": {
+    "provider": "source",
+    "packages": []
+  },
+  "capabilities": {
+    "installable": false
+  },
+  "dependencies": [],
+  "links": {}
+}

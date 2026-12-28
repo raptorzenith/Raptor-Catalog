@@ -1,5 +1,7 @@
 # Répertoire local du Hub
 
+Installer les dépendances du validateur dans Raptor-Catalog avec `npm ci --ignore-scripts`. Le script applique le schéma 1.0 à chaque projet avant de produire les fiches.
+
 Créer dans le dossier parent un fichier privé `raptor-local.json` contenant un tableau JSON des dossiers autorisés, par exemple `["Raptor-Bot","Raptor-Hub","Raptor-Catalog"]`. Garder cette liste et les fiches locales hors de Git. La compilation publique utilise uniquement public-directory.json.
 
 Pour tester le répertoire privé, utiliser `dotnet test Raptor-Hub/tests/Tests.csproj -c Local -p:LocalDirectory=true`. Ne jamais distribuer cette compilation.
