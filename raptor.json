@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0",
+  "id": "raptor-catalog",
+  "name": "Raptor Catalog",
+  "version": null,
+  "author": "RaptorZenith",
+  "publisher": "RAPTOR",
+  "type": "library",
+  "category": "development",
+  "status": "development",
+  "channel": "alpha",
+  "description": {
+    "fr": "Schémas et métadonnées des applications RAPTOR.",
+    "en": "Schemas and metadata for RAPTOR applications."
+  },
+  "repository": "raptorzenith/Raptor-Catalog",
+  "license": "MIT",
+  "platforms": [],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "sourceEntry": "catalog.json",
+  "assets": {
+    "screenshots": []
+  },
+  "distribution": {
+    "provider": "source",
+    "packages": []
+  },
+  "capabilities": {
+    "portable": false,
+    "installable": false,
+    "launchable": false,
+    "updatable": false,
+    "uninstallable": false,
+    "repairable": false
+  },
+  "dependencies": [
+    "Node.js 22 pour les contrôles"
+  ],
+  "links": {
+    "documentation": "docs/RAPTOR_HUB.md",
+    "changelog": "CHANGELOG.md"
+  }
+}

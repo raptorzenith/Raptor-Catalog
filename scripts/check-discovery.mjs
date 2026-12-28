@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
+const m = read('raptor.json');
+assert.equal(m.schemaVersion,'1.0');
+assert.match(m.id,/^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/);
+assert.ok(m.description.fr.trim() && m.description.en.trim());
+assert.ok(fs.statSync(m.links.documentation).isFile());
+if (fs.existsSync('package.json')) assert.equal(m.version,read('package.json').version ?? null);
+if (fs.existsSync('Hub.csproj')) assert.ok(fs.readFileSync('Hub.csproj','utf8').includes('<Version>'+m.version+'</Version>'));
+if (m.version !== null) assert.match(m.version,/^\d+\.\d+\.\d+(?:-[\w.-]+)?$/);
+assert.ok(fs.statSync(m.sourceEntry).isFile());
+assert.deepEqual(m.distribution.packages, [], 'Review package support before activation');
+for(const key of ['installable','launchable','updatable','repairable','uninstallable']) assert.equal(m.capabilities[key],false);
+console.log(m.id,'OK');

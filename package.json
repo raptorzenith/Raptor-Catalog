@@ -1,0 +1,10 @@
+{
+  "name": "raptor-catalog",
+  "private": true,
+  "scripts": {
+    "test": "node scripts/check-discovery.mjs && node scripts/validate.mjs"
+  },
+  "devDependencies": {
+    "ajv": "8.21.0"
+  }
+}

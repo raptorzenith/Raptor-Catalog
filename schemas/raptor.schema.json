@@ -1,0 +1,260 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2048,
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2048
+    },
+    "version": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048,
+          "pattern": "^\\d+\\.\\d+\\.\\d+(-[a-zA-Z0-9.-]+)?$"
+        }
+      ]
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2048
+    },
+    "publisher": {
+      "const": "RAPTOR"
+    },
+    "type": {
+      "enum": [
+        "desktop",
+        "portable",
+        "game",
+        "web",
+        "bot",
+        "service",
+        "cli",
+        "library",
+        "extension"
+      ]
+    },
+    "category": {
+      "enum": [
+        "gaming",
+        "system",
+        "utilities",
+        "development",
+        "ai",
+        "multimedia",
+        "productivity",
+        "network",
+        "communication",
+        "security",
+        "web",
+        "other"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2048
+    },
+    "channel": {
+      "enum": [
+        "stable",
+        "beta",
+        "alpha",
+        "nightly"
+      ]
+    },
+    "description": {
+      "type": "object",
+      "properties": {
+        "fr": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "fr",
+        "en"
+      ]
+    },
+    "repository": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048,
+          "pattern": "^raptorzenith/[a-zA-Z0-9_.-]+$"
+        }
+      ]
+    },
+    "license": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2048
+      }
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2048
+      }
+    },
+    "assets": {
+      "type": "object",
+      "properties": {
+        "screenshots": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2048,
+            "pattern": "^(?!.*\\.\\.)(?!/)[A-Za-z0-9_./-]+$"
+          }
+        },
+        "icon": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048,
+          "pattern": "^(?!.*\\.\\.)(?!/)[A-Za-z0-9_./-]+$"
+        },
+        "banner": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048,
+          "pattern": "^(?!.*\\.\\.)(?!/)[A-Za-z0-9_./-]+$"
+        }
+      }
+    },
+    "distribution": {
+      "type": "object",
+      "required": [
+        "provider",
+        "packages"
+      ],
+      "properties": {
+        "provider": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "packages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "platform",
+              "format",
+              "filename"
+            ],
+            "properties": {
+              "platform": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2048
+              },
+              "format": {
+                "enum": [
+                  "zip",
+                  "exe",
+                  "msi"
+                ]
+              },
+              "filename": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2048,
+                "pattern": "^[\\w.-]+$"
+              },
+              "executable": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2048,
+                "pattern": "^(?!.*\\.\\.)(?!/)[A-Za-z0-9_./-]+$"
+              },
+              "sha256": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2048,
+                "pattern": "^[0-9A-Fa-f]{64}$"
+              }
+            }
+          }
+        }
+      }
+    },
+    "capabilities": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "boolean"
+      }
+    },
+    "dependencies": {
+      "type": "array"
+    },
+    "links": {
+      "type": "object"
+    },
+    "sourceEntry": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2048,
+      "pattern": "^(?!.*\\.\\.)(?!/)[A-Za-z0-9_./-]+$"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "version",
+    "author",
+    "publisher",
+    "type",
+    "category",
+    "status",
+    "channel",
+    "description",
+    "repository",
+    "license",
+    "platforms",
+    "languages",
+    "assets",
+    "distribution",
+    "capabilities",
+    "dependencies",
+    "links"
+  ]
+}

@@ -1,3 +1,6 @@
 *.pem
 *.key
 *.pfx
+
+node_modules/
+.env*
