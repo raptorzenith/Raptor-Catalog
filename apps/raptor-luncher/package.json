@@ -1,0 +1,16 @@
+{
+  "id": "raptor-luncher",
+  "name": "Raptor Luncher",
+  "author": "RaptorZenith",
+  "category": "Gaming",
+  "fr": "Bibliothèque Windows de jeux et de lanceurs.",
+  "en": "Windows library for games and launchers.",
+  "type": "portable",
+  "platform": "win-x64",
+  "version": "0.1.0-alpha.1",
+  "channel": "Alpha",
+  "page": "https://www.raptordev.eu/",
+  "url": "https://github.com/raptorzenith/Raptor-Luncher/releases/download/v0.1.0-alpha.1/RaptorLuncher-Portable-x64-v0.1.0-alpha.1.exe",
+  "bytes": 52736,
+  "sha256": "6DF118AC4E8BD0BA205368FEB440245F1AE79DA1766941332DCE7DBADED394A1"
+}

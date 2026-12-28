@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "apps": [
     {
       "id": "onde",
@@ -17,6 +17,54 @@
       "url": "https://www.raptordev.eu/onde/Onde-0.5.0-Windows-x64.exe",
       "bytes": 155286646,
       "sha256": "8855025D55EF55C1D71D79B9EC3B26A81EED3BDBDF4DCEEC6D54B8D7BD5CBCF8"
+    },
+    {
+      "id": "smart-folder",
+      "name": "Smart Folder",
+      "author": "RaptorZenith",
+      "category": "Utilitaires",
+      "fr": "Tri par nom, extension et date avec aperçu et annulation du dernier tri.",
+      "en": "Sort files by name, extension and date with preview and undo for the last batch.",
+      "type": "portable",
+      "platform": "win-x64",
+      "version": "1.0.0",
+      "channel": "Stable",
+      "page": "https://www.raptordev.eu/",
+      "url": "https://github.com/raptorzenith/Smart-Folder/releases/download/v1.0.0/SmartFolder-Portable-x64-v1.0.0.exe",
+      "bytes": 22528,
+      "sha256": "01FEAD025107D0087750D5B7D6AC733138A35E20538B598649D3E897DE18E9F0"
+    },
+    {
+      "id": "raptor-luncher",
+      "name": "Raptor Luncher",
+      "author": "RaptorZenith",
+      "category": "Gaming",
+      "fr": "Bibliothèque Windows de jeux et de lanceurs.",
+      "en": "Windows library for games and launchers.",
+      "type": "portable",
+      "platform": "win-x64",
+      "version": "0.1.0-alpha.1",
+      "channel": "Alpha",
+      "page": "https://www.raptordev.eu/",
+      "url": "https://github.com/raptorzenith/Raptor-Luncher/releases/download/v0.1.0-alpha.1/RaptorLuncher-Portable-x64-v0.1.0-alpha.1.exe",
+      "bytes": 52736,
+      "sha256": "6DF118AC4E8BD0BA205368FEB440245F1AE79DA1766941332DCE7DBADED394A1"
+    },
+    {
+      "id": "raptor-toolbox",
+      "name": "Raptor ToolBox",
+      "author": "RaptorZenith",
+      "category": "Utilitaires",
+      "fr": "Lanceur d’utilitaires Windows et de raccourcis personnalisés.",
+      "en": "Windows utilities and custom shortcut launcher.",
+      "type": "portable",
+      "platform": "win-x64",
+      "version": "0.2.0-alpha.1",
+      "channel": "Alpha",
+      "page": "https://www.raptordev.eu/",
+      "url": "https://github.com/raptorzenith/Raptor-ToolBox/releases/download/v0.2.0-alpha.1/RaptorToolBox-Portable-x64-v0.2.0-alpha.1.exe",
+      "bytes": 45568,
+      "sha256": "4C4EBEA7FFD28AB366F3A661CA62B77BA56A986496C25244BF5DA420143F6A63"
     }
   ]
 }

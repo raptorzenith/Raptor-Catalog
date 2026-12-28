@@ -19,7 +19,9 @@ else{
  assert(verify('sha256',fs.readFileSync('catalog.json'),{key:fs.readFileSync('bundle.pub'),dsaEncoding:'ieee-p1363'},fs.readFileSync('catalog.sig')));
  const ids=new Set();
  for(const a of catalog.apps){
-  assert.match(a.url,/^https:\/\/(www\.raptordev\.eu\/[a-z0-9-]+\/|github\.com\/raptorzenith\/Onde\/releases\/download\/[\w.-]+\/)[\w.-]+\.exe$/);
+  const repo = ['Smart-Folder','Raptor-Luncher','Raptor-ToolBox'].find(r=>r.toLowerCase()===a.id);
+  if(repo) assert.equal(a.url, 'https://github.com/raptorzenith/'+repo+'/releases/download/v'+a.version+'/'+repo.replace('-','')+'-Portable-x64-v'+a.version+'.exe');
+  else assert.match(a.url,/^https:\/\/(www\.raptordev\.eu\/[a-z0-9-]+\/|github\.com\/raptorzenith\/Onde\/releases\/download\/[\w.-]+\/)[\w.-]+\.exe$/);
   assert(!a.url.includes('..'));
   assert.match(a.page,/^https:\/\/www\.raptordev\.eu\/[\w/-]*$/);
   assert(!ids.has(a.id+':'+a.channel));ids.add(a.id+':'+a.channel);

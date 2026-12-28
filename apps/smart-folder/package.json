@@ -1,0 +1,16 @@
+{
+  "id": "smart-folder",
+  "name": "Smart Folder",
+  "author": "RaptorZenith",
+  "category": "Utilitaires",
+  "fr": "Tri par nom, extension et date avec aperçu et annulation du dernier tri.",
+  "en": "Sort files by name, extension and date with preview and undo for the last batch.",
+  "type": "portable",
+  "platform": "win-x64",
+  "version": "1.0.0",
+  "channel": "Stable",
+  "page": "https://www.raptordev.eu/",
+  "url": "https://github.com/raptorzenith/Smart-Folder/releases/download/v1.0.0/SmartFolder-Portable-x64-v1.0.0.exe",
+  "bytes": 22528,
+  "sha256": "01FEAD025107D0087750D5B7D6AC733138A35E20538B598649D3E897DE18E9F0"
+}

@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import {validate} from './validate.mjs';
 const reviews=[];
-for(const repo of ['Raptor-Hub','Raptor-Bot','Raptor-Luncher','Raptor-Status']){
+for(const repo of ['Raptor-Hub','Raptor-Bot','Raptor-Luncher','Raptor-Status','Raptor-ToolBox','Smart-Folder']){
  const response=await fetch('https://api.github.com/repos/raptorzenith/'+repo+'/releases?per_page=5',{headers:{Accept:'application/vnd.github+json','User-Agent':'Raptor-Catalog'}});
  if(!response.ok) throw Error(repo+' '+response.status);
  for(const release of await response.json()){
